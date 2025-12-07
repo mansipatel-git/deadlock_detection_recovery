@@ -1,0 +1,6 @@
+[Time 001] P0 requested 1 2 3 
+[Time 002] Request WAITING for P0
+[Time 003] DEADLOCK DETECTED (P0-R1-P0)
+[Time 004] DEADLOCK DETECTED (P0-R1-P0)
+[Time 005] Manual recovery initiated
+[Time 006] Killing P1
